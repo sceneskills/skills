@@ -3,7 +3,7 @@
   "name": "io.github.sceneskills/sceneskills",
   "title": "SceneSkills",
   "description": "Search 1,100+ motion templates and 24 film kits for AI-made videos, with previews and prices.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://sceneskills.com/connect",
   "repository": {
     "url": "https://github.com/sceneskills/skills",
@@ -13,6 +13,22 @@
     {
       "type": "streamable-http",
       "url": "https://sceneskills.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/sceneskills/skills/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://sceneskills.com/assets/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
     }
   ]
 }
