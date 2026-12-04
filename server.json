@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sceneskills/sceneskills",
+  "title": "SceneSkills",
+  "description": "Search 1,100+ motion templates and 24 film kits for AI-made videos, with previews and prices.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sceneskills.com/connect",
+  "repository": {
+    "url": "https://github.com/sceneskills/skills",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sceneskills.com/mcp"
+    }
+  ]
+}
